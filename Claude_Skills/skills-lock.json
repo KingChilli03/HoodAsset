@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "anatomy": {
+      "commit": "72b6016218c2baf768d515b6413506254ed7fa20",
+      "computedHash": "f4d49e422cb6bc61ceb5665fe693014c999327b3fdfc473e1c5ff8a25fc7ae76",
+      "skillPath": "SKILL.md",
+      "source": "Nyxera0x/anatomy",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
